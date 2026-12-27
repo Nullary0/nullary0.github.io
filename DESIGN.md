@@ -1,0 +1,3 @@
+# Design
+Amber editorial cover, graphite evidence exhibit, paper project index. Original parenthesis/dot motif references the name: a nullary function accepts zero arguments. The real audit is the first visual proof, and a searchable-by-category project catalog follows. A muted green closing section gives the denser pages room to breathe.
+Tokens: graphite #151817; terminal #1b201d; paper #f5f2e9; amber #ffbf70; success #97e2b2; warning #ff9e80. Type: self-hosted Barlow Condensed bold, Jost regular/bold, system monospaced for code and exact facts. 1250px max frame uses 52px desktop / 16–20px phone margins. Motion limited to opening mark and short, interruptible state change; reduced-motion disables both. No CDN, external runtime requests, cookies or persistence.
